@@ -1,26 +1,11 @@
 {
-    "description": "Kevin N. Chen is a designer and programmer. This is a living selection of their work.",
+    "description": "Varun Sangani is a designer and researcher based in D\u00fcsseldorf.",
     "projects": [
-        "file-gallery",
-        "kevin-garden",
-        "mackerel",
-        "calico",
-        "i-am-very-young-and-i-am-learning-how-to-live",
-        "font-fish",
-        "the-new-journal",
-        "garden-posters",
-        "twelve-things",
-        "misc-posters-2023",
-        "watercolor",
-        "nuclear-landscapes",
-        "cardboard-information",
-        "snail-snail",
-        ".misc-posters-2022",
-        ".coursework-gd",
-        ".yale-computer-society",
-        "ray-tracer",
-        ".vga-color-mode",
-        "blender-spikegen",
-        ".nist-dlmf"
+        "moving-protest-site",
+        "wetterbank",
+        "agile-rwe",
+        "kalink",
+        "stri-mandala",
+        "spatialising-protests"
     ]
 }

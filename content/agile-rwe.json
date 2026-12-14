@@ -1,0 +1,26 @@
+{
+    "title": "agile project management at rwe",
+    "slug": "agile-rwe",
+    "type": "research",
+    "tags": "human-computer interaction, qualitative research, interviews, thematic analysis, collaboration and organisational culture",
+    "thumbnail": {
+        "src": "/media/thumbs/agile-rwe.webp",
+        "alt": "Three levels of challenge in adopting Scrum at RWE: management, team and individual"
+    },
+    "date": "2025",
+    "dateLong": "2025",
+    "description": "",
+    "descriptionLong": [
+        "Master’s thesis, Hochschule Rhein-Waal · 2025 · with <a href=\"https://ayushbhamu.design/index.html\" rel=\"noopener\" target=\"_blank\">Ayush Bhamu</a> · supervisors: <a href=\"https://www.researchgate.net/profile/Kai-Essig\" rel=\"noopener\" target=\"_blank\">Prof. Dr. Kai Essig</a>, <a href=\"https://www.linkedin.com/in/jan-ely/\" rel=\"noopener\" target=\"_blank\">Mr. Jan Ely</a>",
+        "My master’s thesis, written with Ayush Bhamu, on why Scrum so often turns into “Agile on paper” at a large German energy company. We interviewed nine people at RWE and traced the challenges at the levels of management, team and individual.",
+        "<a href=\"https://doi.org/10.5281/zenodo.22128206\" rel=\"noopener\" target=\"_blank\">Read the full thesis here</a>."
+    ],
+    "main": [
+        {
+            "contents": [
+                "<p><small>Management</small><br>Top-down control. Scope, time and capacity are set from above.</p><p><small>Team</small><br>Scope churn. Plans change in the middle of a sprint.</p><p><small>Individual</small><br>Less autonomy. Motivation dips when people feel over-controlled.</p>"
+            ]
+        }
+    ],
+    "titleLong": "investigating the challenges of agile project management at rwe"
+}

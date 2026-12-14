@@ -1,0 +1,25 @@
+{
+    "title": "cv",
+    "slug": "cv",
+    "type": "design",
+    "tags": "",
+    "thumbnail": {
+        "src": "",
+        "alt": ""
+    },
+    "date": "",
+    "dateLong": "",
+    "description": "",
+    "descriptionLong": [
+        "**Experience**",
+        "Junior Designer at <a href=\"https://planwerkstatt.studio\" rel=\"noopener\" target=\"_blank\">Planwerkstatt</a><br><small>11/2024 – present<br>Bedburg-Hau, Germany<br>Working student designer until 01/2026</small>",
+        "Academic Tutor to <a href=\"https://www.researchgate.net/profile/Kai-Essig\" rel=\"noopener\" target=\"_blank\">Prof. Dr. Kai Essig</a><br><small>10/2024 – 09/2025<br>Hochschule Rhein-Waal, Kamp-Lintfort, Germany<br>UX Psychology: 10/2024 – 03/2025<br>Human-Computer Interaction: 04/2025 – 09/2025</small>",
+        "Designer and Architecture Intern, India<br><small>04/2019 – 06/2023<br>Various architecture and design studios</small>",
+        "**Education**",
+        "Master of Science in <a href=\"https://www.hochschule-rhein-waal.de/en/usability-engineering-msc\" rel=\"noopener\" target=\"_blank\">Usability Engineering (HCI)</a><br><small>10/2023 – 01/2026<br>Hochschule Rhein-Waal, Kamp-Lintfort, Germany<br>Grade: 1,5 (German grading scale)</small>",
+        "Bachelor of Architecture in <a href=\"https://nuv.ac.in/schools/environmental-design-and-architecture/\" rel=\"noopener\" target=\"_blank\">Urban Design and Architecture</a><br><small>10/2016 – 08/2022<br>Navrachana University, Vadodara, India</small>",
+        "For more detail, see my <a href=\"/media/Varun_Sangani_CV.pdf\" rel=\"noopener\" target=\"_blank\">full CV</a>",
+        "<a href=\"/projects/contact\">Get in touch</a>"
+    ],
+    "main": []
+}

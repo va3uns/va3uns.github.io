@@ -1,0 +1,30 @@
+{
+    "title": "impressum",
+    "slug": "impressum",
+    "type": "design",
+    "tags": "",
+    "thumbnail": {
+        "src": "",
+        "alt": ""
+    },
+    "date": "",
+    "dateLong": "",
+    "description": "",
+    "descriptionLong": [
+        "Legal notice according to § 5 DDG",
+        "**Responsible for this website**",
+        "Varun Sangani<br/>Düsseldorf, Germany<br/>Full postal address on request by email.",
+        "**Contact**",
+        "Email: <a href=\"mailto:varuns@ik.me\">varuns@ik.me</a>",
+        "**Responsible for content**",
+        "According to § 18 para. 2 MStV: Varun Sangani, contact as above.",
+        "**Links to other websites**",
+        "This site links to external pages. I have no influence on their content and am not responsible for it. I checked the links when I added them, and I will remove a link if I learn that the page it leads to breaks the law.",
+        "**Copyright**",
+        "The texts and images on this site, including the project drawings and figures, are mine or made together with the people named on each page. Please ask before you reuse them.",
+        "**Credits**",
+        "Favicon: “Letter V” icon by MangMARU from Flaticon. The favicon changes on every click, using emoji from <a href=\"https://frankmoji.com\" target=\"_blank\" rel=\"noopener\">FrankMoji</a> by Frank Rausch, licensed under <a href=\"https://creativecommons.org/licenses/by-nc-nd/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-NC-ND 4.0</a>, used unmodified.",
+        "Website code and design based on <a href=\"https://github.com/inchkev/inchkev.github.io\" target=\"_blank\" rel=\"noopener\">inchkev.github.io</a> by Kevin N. Chen, licensed under GPL-3.0."
+    ],
+    "main": []
+}

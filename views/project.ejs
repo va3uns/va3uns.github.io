@@ -1,6 +1,6 @@
 <%- include("partials/head", {
-  title: title + " - kevin n. chen",
-  description: "Kevin N. Chen is a designer and programmer.",
+  title: title + " - varun sangani",
+  description: "Varun Sangani is a designer and researcher based in Düsseldorf.",
   // themeColor: "#ffffff",
   themeColor: "#008400",
   slug: slug,
@@ -9,10 +9,8 @@
 
 <!--
 
-  copyright 2023-2026 kevin n. chen
-  source: https://github.com/inchkev/inchkev.github.io
-
-  this website was made by hand.
+  website code and design based on https://github.com/inchkev/inchkev.github.io
+  by kevin n. chen (GPL-3.0). content copyright varun sangani.
 
 -->
 
@@ -22,13 +20,13 @@
 
       <!-- Left (title, date, long description) -->
       <section class="flex-description y-scrollable auto-padding">
-        <h1><a href="/">kevin n. chen</a></h1>
+        <h1><a href="/">varun sangani</a></h1>
 
         <div id="title">
           <h2 class="color-<%= type %>"><%= locals.titleLong ? titleLong : title %></h2>
           <div id="metadata" class="color-<%= type %> small">
-            <p><%= dateLong %></p>
-            <p>tags: <%= tags %></p>
+            <% if (dateLong) { %><p><%= dateLong %></p><% } %>
+            <% if (tags) { %><p>tags: <%= tags %></p><% } %>
           </div>
         </div>
 
@@ -105,6 +103,7 @@
   </main>
 
   <script src="/js/project.min.js" defer></script>
+  <script src="/js/favicon.js" defer></script>
   <!-- the un-minified version can be found at "/js/project.js" -->
   <!-- (or visit the github source) -->
 </body>

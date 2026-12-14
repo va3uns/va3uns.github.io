@@ -1,15 +1,15 @@
 {
-  "name": "inchkev.github.io",
-  "description": "Living index of my work",
+  "name": "va3uns.github.io",
+  "description": "Varun Sangani, designer and researcher",
   "main": "src/render-pages.js",
   "scripts": {
     "build": "node src/render.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/inchkev/inchkev.github.io.git"
+    "url": "git+https://github.com/va3uns/va3uns.github.io.git"
   },
-  "author": "Kevin Chen",
+  "author": "Varun Sangani (site code by Kevin N. Chen)",
   "license": "GPL-3.0-only",
   "type": "module",
   "dependencies": {

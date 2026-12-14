@@ -1,28 +1,14 @@
 <%- include("partials/head", {
-  title: "kevin n. chen",
-  description: "Kevin N. Chen is a designer and programmer. This is a living selection of their work.",
+  title: "varun sangani",
+  description: "Varun Sangani is a designer and researcher based in Düsseldorf.",
   themeColor: "#008400",
   styles: ["/css/main.css"]}); %>
 </head>
 
 <!--
 
-                    <'))><
-
-       ><(((°>                            <*))><
-
-  kevinnchen.com (canonically), terrible.day, kevinning.com, inchkev.com
-
-  credits & inspiration
-    - https://stuart-bertolotti-bailey.org/
-    - https://laurel.world/
-    - https://mindyseu.com/
-    - https://chia.design/
-
-  copyright 2023-2026 kevin n. chen
-  source: https://github.com/inchkev/inchkev.github.io
-
-  this website was made by hand and generated with a script that I wrote by hand.
+  website code and design based on https://github.com/inchkev/inchkev.github.io
+  by kevin n. chen (GPL-3.0). content copyright varun sangani.
 
 -->
 
@@ -33,24 +19,23 @@
       <!-- Left -->
       <section class="flex-left y-scrollable auto-padding">
         <h1>
-          kevin n. chen is a <span class="color-design">designer</span> and <span class="color-programming">programmer</span>
-          based in new york from maryland
+          varun sangani is a <span class="color-design">designer</span> and <span class="color-research">researcher</span>
+          based in düsseldorf from india
         </h1>
         <p>
-          they are interested in tool-making, infrastructure, visibility, gardening, gathering,
-          hosting, archiving, printing, websites, engines, systems, performance, and open source
+          i am interested in the politics of public space, qualitative research, participatory design and speculative design
         </p>
         <p>
-          they tend a garden at <a class="color-design" href="https://kevin.garden">kevin.garden</a>, where they arrange files,
-          plot directories, and sometimes grow vegetables and herbs
+          i work as a junior designer at <a class="color-design" href="https://planwerkstatt.studio" target="_blank">planwerkstatt</a>,
+          translating the brand experiences of automotive and other premium brands into trade-fair spaces
         </p>
         <p>
           (links)
-          <a href="mailto:k@kevinnchen.com">email</a>,
-          <a href="https://www.are.na/kevin" target="_blank">are.na</a>,
-          <a href="https://twitter.com/inchkev" target="_blank">twitter</a>,
-          <a href="https://www.instagram.com/inchkev/" target="_blank">instagram</a>,
-          <a href="https://github.com/inchkev" target="_blank">github</a>
+          <a href="mailto:varuns@ik.me">email</a>,
+          <a href="https://www.linkedin.com/in/varunsangani" target="_blank">linkedin</a>,
+          <a href="https://github.com/va3uns" target="_blank">github</a>,
+          <a href="projects/cv">cv</a>,
+          <a href="projects/about">about</a>
         </p>
 
         <div id="projects">
@@ -72,8 +57,8 @@
 
         <p>
           filter by <button name="design" class="color-design">design</button>,
-          <button name="programming" class="color-programming">programming</button>,
-          <button name="other" class="color-other">misc</button>
+          <button name="research" class="color-research">research</button>,
+          <button name="criticism" class="color-criticism">criticism</button>
         </p>
       </section>
 
@@ -105,13 +90,28 @@
   </main>
 
   <footer>
-    <p>(see also)</p>
-    <p><a href="https://p.kevin.garden">weblog</a></p>
-    <p><a href="https://file.gallery">file.gallery</a></p>
-    <p><a href="https://font.fish">font.fish</a></p>
+    <p>(düsseldorf, germany)</p>
+    <p id="local-time"></p>
+    <p><a href="projects/impressum">impressum</a></p>
   </footer>
 
+  <script>
+    (function () {
+      var el = document.getElementById("local-time");
+      function tick() {
+        try {
+          el.textContent = new Intl.DateTimeFormat("en-GB", {
+            timeZone: "Europe/Berlin", hour: "2-digit", minute: "2-digit", timeZoneName: "short"
+          }).format(new Date());
+        } catch (e) { el.textContent = ""; }
+      }
+      tick();
+      setInterval(tick, 10000);
+    })();
+  </script>
+
   <script src="/js/index.min.js" defer></script>
+  <script src="/js/favicon.js" defer></script>
   <!-- the un-minified version can be found at "/js/index.js" -->
   <!-- (or visit the github source) -->
 </body>
