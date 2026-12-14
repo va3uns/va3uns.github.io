@@ -1,13 +1,11 @@
-### [kevinnchen.com](https://kevinnchen.com) or [kevinning.com](https://kevinning.com) or [inchkev.com](https://inchkev.com) or [terrible.day](https://terrible.day)
+### [varunsangani.de](https://varunsangani.de)
 
-Create pages as json in `content/`, link them in `content/home.json`,
-media goes in `media/`, edit templates in `views/`, render everything to
-html using `npm run build` which calls `node src/render.js` under the hood.
+Portfolio of Varun Sangani, designer and researcher based in Düsseldorf.
 
-`src/render.js` parses the jsons and uses ejs to fill in the relevant templates. `render.js` is licensed under [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
-The ejs templates can be found in `views/`.
+The code and design of this site are based on [inchkev.github.io](https://github.com/inchkev/inchkev.github.io)
+by Kevin N. Chen, and are licensed under [GPL-3.0](LICENSE) like the original. Texts, images and drawings are
+© Varun Sangani unless a page says otherwise.
 
-`js/main.js` is in `index.html` and does some hover highlighting (it doesn't work well on mobile, sorry). `js/project.js`
-is in every project html and does some math to smooth zoom-in on images when clicked.
-
-`css/` contains all the website's css.
+Add a project as a json file in `content/`, list its slug in `content/_index.json`, put its media in `media/<slug>/`,
+then run `npm install` once and `npm run build`. This renders `index.html` and `projects/*.html`, which are committed
+and served by GitHub Pages. Categories are `design`, `research` and `criticism`.
