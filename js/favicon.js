@@ -8,12 +8,10 @@
     if (!l) { l = document.createElement('link'); l.rel = 'icon'; document.head.appendChild(l); }
     return l;
   }
-  document.addEventListener('click', function () {
-    var i;
-    do { i = Math.floor(Math.random() * names.length); } while (i === last && names.length > 1);
-    last = i;
-    var l = link();
-    l.type = 'image/svg+xml';
-    l.href = '/frankmoji/' + names[i] + '.svg';
-  });
+  document.addEventListener('click', (function () {
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = '//gc.zgo.at/count.js';
+  s.setAttribute('data-goatcounter', 'https://YOURCODE.goatcounter.com/count');
+  document.head.appendChild(s);
 })();
