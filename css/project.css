@@ -40,7 +40,8 @@
     display: -webkit-flex;
   display: flex;
 
-  justify-content: space-between;
+  flex-direction: column;
+  gap: 0.6em;
   width: 100%;
 }
 

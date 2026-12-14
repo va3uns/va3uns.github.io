@@ -1,8 +1,8 @@
 {
-    "title": "spatialising protests",
+    "title": "Spatialising Protests",
     "slug": "spatialising-protests",
     "type": "research",
-    "tags": "urban public space, social encounters, collective behaviour, qualitative research, space syntax",
+    "tags": "urban public space, space syntax, thesis",
     "thumbnail": {
         "src": "/media/spatialising-protests/book.webp",
         "alt": "Mockup of the bound bachelor’s thesis Spatialising Protests"
@@ -11,9 +11,9 @@
     "dateLong": "2021",
     "description": "",
     "descriptionLong": [
-        "Bachelor’s thesis, Navrachana University · 2021 · supervisor: <a href=\"https://pratyushshankar.com\" rel=\"noopener\" target=\"_blank\">Prof. Pratyush Shankar</a>",
-        "My bachelor’s thesis on how Delhi’s official protest site was pushed ever farther from Parliament, and how the street layout around Jantar Mantar and the Boat Club lawns shapes the crowds that gather there. I compared the two sites with space syntax analysis, site photographs and conversations.",
-        "<a href=\"https://doi.org/10.5281/zenodo.22127781\" rel=\"noopener\" target=\"_blank\">Read the full thesis here</a>."
+        "Spatialising Protests is my bachelor’s thesis on how Delhi’s official protest site was pushed ever farther from Parliament, and how the street layout around Jantar Mantar and the Boat Club lawns shapes the crowds that gather there. I compared the two sites with space syntax analysis, site photographs and conversations.",
+        "Written at Navrachana University, Vadodara, under the guidance of [Prof. Pratyush Shankar](https://pratyushshankar.com). I have started to carry it forward in [India’s Moving Protest Site](/projects/moving-protest-site).",
+        "[Link to the thesis](https://doi.org/10.5281/zenodo.22127781)"
     ],
     "main": [
         {
@@ -32,5 +32,5 @@
             ]
         }
     ],
-    "titleLong": "spatialising protests: perceiving the role of urban public spaces in the culture of dissent in new delhi, india"
+    "titleLong": "Spatialising Protests: Perceiving the Role of Urban Public Spaces in the Culture of Dissent in New Delhi, India"
 }

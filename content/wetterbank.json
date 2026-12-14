@@ -1,19 +1,19 @@
 {
-    "title": "wetterbank",
+    "title": "Wetterbank",
     "slug": "wetterbank",
     "type": "design",
-    "tags": "design fiction, talking street furniture, social encounters, small talk, humour as critique",
+    "tags": "design fiction, talking street furniture, small talk",
     "thumbnail": {
-        "src": "/media/wetterbank/wetterbank.gif",
-        "alt": "Screen recording of the Wetterbank website: the introduction, then a weather complaint being typed into the form"
+        "src": "/media/wetterbank/cover.webp",
+        "alt": "The Wetterbank website: a bench icon, the headline “Wetterbank is a bench that starts conversations between strangers”, and a File a complaint button"
     },
     "date": "2026–",
     "dateLong": "2026–",
     "description": "",
     "descriptionLong": [
-        "Design fiction and research project · 2026– · self-initiated · <a href=\"https://va3uns.github.io/wetterbank/\" rel=\"noopener\" target=\"_blank\">va3uns.github.io/wetterbank</a>",
-        "A design fiction about a bench at a Düsseldorf tram stop that starts conversations between strangers by helping them file complaints about the weather. It asks whether a talking object opens a conversation between people or quietly replaces it. The bench does not exist. Yet.",
-        "<a href=\"https://va3uns.github.io/wetterbank/\" rel=\"noopener\" target=\"_blank\">Follow the project and its documentation here</a>."
+        "Wetterbank is a design fiction about a bench at a Düsseldorf tram stop that starts conversations between strangers by helping them file complaints about the weather. It asks whether a talking object opens a conversation between people or quietly replaces it. The bench does not exist. Yet.",
+        "A self-initiated design fiction and research project.",
+        "[Link to the project website](https://varunsangani.de/wetterbank/)"
     ],
     "main": [
         {
