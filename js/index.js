@@ -20,7 +20,7 @@ document.querySelectorAll("[data-project]").forEach((element) => {
   });
 });
 
-const buttonNames = ["design", "research", "criticism"];
+const buttonNames = ["design", "research", "misc"];
 
 document.querySelectorAll("button").forEach((button) => {
   button.addEventListener("click", function (_) {

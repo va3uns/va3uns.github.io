@@ -2,7 +2,7 @@
   --color-background: #f8f8f8;
   --color-design: #008400;
   --color-research: #b06200;
-  --color-criticism: #bd1c90;
+  --color-misc: #bd1c90;
 }
 
 html, body, main {
@@ -165,7 +165,7 @@ a::before {
 a:hover::before,
 .color-research.selected a::before,
 .color-design.selected a::before,
-.color-criticism.selected a::before {
+.color-misc.selected a::before {
   color: white;
 }
 .box.color-research.selected a::after,
@@ -187,15 +187,15 @@ a.color-design:hover * {
   background-color: var(--color-design);
   color: white;
 }
-.color-criticism, .color-criticism > * {
-  color: var(--color-criticism);
+.color-misc, .color-misc > * {
+  color: var(--color-misc);
 }
-.box.color-criticism.selected a::after,
-ol li.color-criticism.selected *,
-.color-criticism a:hover,
-a.color-criticism:hover,
-a.color-criticism:hover * {
-  background-color: var(--color-criticism);
+.box.color-misc.selected a::after,
+ol li.color-misc.selected *,
+.color-misc a:hover,
+a.color-misc:hover,
+a.color-misc:hover * {
+  background-color: var(--color-misc);
   color: white;
 }
 button {
@@ -217,9 +217,9 @@ button.color-design.selected {
   background-color: var(--color-design);
   color: white;
 }
-button.color-criticism:hover,
-button.color-criticism.selected {
-  background-color: var(--color-criticism);
+button.color-misc:hover,
+button.color-misc.selected {
+  background-color: var(--color-misc);
   color: white;
 }
 

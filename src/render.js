@@ -34,7 +34,7 @@ const HOME_FILENAME = '_index.json';
 
 // Pre-compiled regexes
 const IMAGE_EXT_RE = /\.(jpe?g|png|gif|webp|apng|svg|bmp|ico)$/i;
-const IMAGE_THUMB_EXT_RE = /\.(jpe?g|png|webp)$/i;
+const IMAGE_THUMB_EXT_RE = /\.(jpe?g|png|webp|gif)$/i;
 const VIDEO_EXT_RE = /\.(mp4|webm|ogg)$/i;
 const PDF_EXT_RE = /\.pdf$/i;
 const YOUTUBE_RE = /^(?:https?:\/\/)?(?:(?:www\.|m\.)?youtube\.com|youtu\.be)\/(?:(?:watch|v|embed)(?:\.php)?(?:\?.*v=|\/))?([a-zA-Z0-9_-]+)(?:\S*)$/;

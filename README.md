@@ -8,4 +8,4 @@ by Kevin N. Chen, and are licensed under [GPL-3.0](LICENSE) like the original. T
 
 Add a project as a json file in `content/`, list its slug in `content/_index.json`, put its media in `media/<slug>/`,
 then run `npm install` once and `npm run build`. This renders `index.html` and `projects/*.html`, which are committed
-and served by GitHub Pages. Categories are `design`, `research` and `criticism`.
+and served by GitHub Pages. Categories are `design`, `research` and `misc`.

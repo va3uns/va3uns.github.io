@@ -4,18 +4,27 @@
     "type": "design",
     "tags": "design fiction, talking street furniture, social encounters, small talk, humour as critique",
     "thumbnail": {
-        "src": "/media/thumbs/wetterbank.webp",
-        "alt": "Wetterbank, a talking bench at a Düsseldorf tram stop"
+        "src": "/media/wetterbank/wetterbank.gif",
+        "alt": "Screen recording of the Wetterbank website: the introduction, then a weather complaint being typed into the form"
     },
-    "date": "2026–ongoing",
-    "dateLong": "2026 – ongoing",
+    "date": "2026–",
+    "dateLong": "2026–",
     "description": "",
     "descriptionLong": [
-        "Design fiction and research project · 2026 – ongoing · self-initiated · <a href=\"https://va3uns.github.io/wetterbank/\" rel=\"noopener\" target=\"_blank\">va3uns.github.io/wetterbank</a>",
+        "Design fiction and research project · 2026– · self-initiated · <a href=\"https://va3uns.github.io/wetterbank/\" rel=\"noopener\" target=\"_blank\">va3uns.github.io/wetterbank</a>",
         "A design fiction about a bench at a Düsseldorf tram stop that starts conversations between strangers by helping them file complaints about the weather. It asks whether a talking object opens a conversation between people or quietly replaces it. The bench does not exist. Yet.",
         "<a href=\"https://va3uns.github.io/wetterbank/\" rel=\"noopener\" target=\"_blank\">Follow the project and its documentation here</a>."
     ],
     "main": [
+        {
+            "class": "media-grid-1 centered-2",
+            "contents": [
+                {
+                    "src": "/media/wetterbank/wetterbank.gif",
+                    "alt": "Screen recording of the Wetterbank website: the introduction, then a weather complaint being typed into the form"
+                }
+            ]
+        },
         {
             "contents": [
                 "<p>The weather is the safest way to start a conversation.</p><p>+ The tram is late. Again.</p><p>+ Nobody at the stop says a word.</p><p>= A bench that speaks first.</p>"

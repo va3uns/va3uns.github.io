@@ -1,17 +1,17 @@
 {
     "title": "india’s moving protest site",
     "slug": "moving-protest-site",
-    "type": "criticism",
+    "type": "misc",
     "tags": "",
     "thumbnail": {
         "src": "/media/moving-protest-site/dharna-chalta-hai.webp",
         "alt": "Illustration of a protest camp walking on bamboo legs away from Parliament, its footprints marking Delhi protest sites from the 1920s to 2026"
     },
-    "date": "2026–ongoing",
-    "dateLong": "2026 – ongoing",
+    "date": "2026–",
+    "dateLong": "2026–",
     "description": "",
     "descriptionLong": [
-        "Spatial criticism · 2026 · continues my <a href=\"/projects/spatialising-protests\">bachelor’s thesis</a> from 2021",
+        "Spatial criticism · 2026– · continues my <a href=\"/projects/spatialising-protests\">bachelor’s thesis</a> from 2021",
         "A work in progress that follows how Delhi keeps moving the places where protest is allowed: a designated street, a fenced lawn, a sealed border, a closed metro station. It continues my bachelor’s thesis and asks what happens to a democracy when it decides where dissent may stand.",
         "<a href=\"https://doi.org/10.5281/zenodo.22127781\" rel=\"noopener\" target=\"_blank\">Read the 2021 thesis here</a>."
     ],
